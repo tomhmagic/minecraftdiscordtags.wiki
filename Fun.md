@@ -29,3 +29,4 @@
 | `xg` | Fun | Active | `XG be vibing, let’s vibe with him <a:steve_spin:840718497591328798>` |
 | `yd` | Fun | Active | `You don't.` |
 | `yes` | Fun | Active | `minecraft yes yes` |
+| `winner` | Fun | Active | `Winner winner chicken dinner! Drumstick? 🍗` |
