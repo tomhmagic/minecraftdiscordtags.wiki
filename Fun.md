@@ -15,6 +15,7 @@
 | `jura` | Fun | Active | `Jura is the smartest person you’ll ever know, confirmed. No exceptions. None.` |
 | `ky` | Fun | Active | `Ky is the best meanie` |
 | `LZA` | Fun | Active | `LZA kinda sus, lol` |
+| `mommad` | Fun | Active | `Don't make Mother angry.` |
 | `murph` | Fun | Active | `The man, the legend, the **original**, the one and only. You know em, you love em, it’s Murph lord <:mc_heart:589630433243955205>` |
 | `murphban` | Fun | Active | `<:dynoSuccess:696561641227288639> ***MoonbootMurphy#0001 has been banned***` |
 | `np` | Fun | Active | `No problem.` |
