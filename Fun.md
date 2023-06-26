@@ -10,6 +10,7 @@
 | `coffee` | Fun | `It's a long story...` |
 | `cookie` | Fun | `Here, have a hug in case you need one <:huggies:787588010521919488>` |
 | `creeper` | Fun | `ssssss...` |
+| `DaD` | Fun | `*Discord After Dark*` |
 | `fork` | Fun | `🍴The Forks have been lifted. May the Forks be with you.` |
 | `jura` | Fun | `Jura is the smartest person you’ll ever know, confirmed. No exceptions. None.` |
 | `ky` | Fun | `Ky is the best meanie` |
