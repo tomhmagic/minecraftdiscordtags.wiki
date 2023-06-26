@@ -12,6 +12,7 @@
 | `nopirate` | Don't pirate the game | Active | `**Don’t pirate the game.** Buy Minecraft from <https://minecraft.net> or your device’s app store. The Minecraft End User License Agreement prohibits pirating or redistributing the game, and buying, selling, renting, sharing, or transferring accounts. <https://minecraft.net/eula> https://i.imgur.com/hBYu5ZI.png` |
 | `ot` | On topic | Active | `🎯 **Stay on topic!** Check out <#401141902797307905> to find the appropriate channel to post in. Go to <#305580569238962186> to chat about things that aren't Minecraft.` |
 | `pii` | No personal info | Active | `<#302094807046684672> 🛡️ **7. No personal information.** Protect your own privacy and safety, as well as that of others, by not requesting or sharing personal information.` |
+| `pol` | Political discussions | Active | `<#302094807046684672> 🏛️ **No political or religious topics.** These complex subjects result in controversial and offensive posts.` |
 | `pref` | Eddition preference | Active | `**Minecraft is Minecraft.** All editions are great and each has its own strong points. Play the edition that you prefer and let others do the same.` |
 | `spam` | No spamming | Active | `✋ Please dont spam here!` |
 | `staffping` | Staff ping rule | Active | `🔕 **5. Don't @mention or direct message Minecraft Staff.** Respect their time, they're people too.` |
