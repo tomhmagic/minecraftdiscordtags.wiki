@@ -13,7 +13,4 @@
 | `roles` | role info | Active | `<:agnes:494553591755833355> Check out our <#586810835498696704> to learn more about earning roles and permissions to use LFG and send images!` |
 | `welcome` | Welcome message | Active | `👋 Welcome to all new members! 📖 Review <#302094807046684672>, <#586810835498696704>, and <#401141902797307905>. 🎯 Stay on topic. 🗨️ Go to <#305580569238962186> for non-Minecraft chat.` |
 | `whyban` | Enforcement info | Active | `<:challenges_og:688934072424333444> **Please do not discuss enforcement actions taken against members in channels.** Feel free to ping **a** Moderator or Administrator if you have a question or concern about the rules or any enforcement action **you** have received. We will handle discussions about that matter in a private channel on this server.` |
-| `xp` | XP info | Active | `<:jeb_curious:627001713207017484> <#586810835498696704>: **You earn the Proven Adventurer role automatically by chatting**.
-We are not able to accelerate this process, and we are not able to give status updates or estimates on how long it will take to get your role. 
-
-**__Do not spam__ or post across multiple channels, as it is against the rules and does __not get you the role any faster__.**` |
+| `xp` | XP info | Active | `<:jeb_curious:627001713207017484> <#586810835498696704>: **You earn the Proven Adventurer role automatically by chatting**. We are not able to accelerate this process, and we are not able to give status updates or estimates on how long it will take to get your role. **__Do not spam__ or post across multiple channels, as it is against the rules and does __not get you the role any faster__.**` |
